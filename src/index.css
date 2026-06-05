@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/* Floating Vertical */
+@keyframes floatY {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-18px); }
+}
+.animate-floatY {
+  animation: floatY 4s ease-in-out infinite;
+}
+
+/* Floating Horizontal */
+@keyframes floatX {
+  0%,100% { transform: translateX(0); }
+  50% { transform: translateX(18px); }
+}
+.animate-floatX {
+  animation: floatX 6s ease-in-out infinite;
+}
+
+/* Floating Diagonal */
+@keyframes floatXY {
+  0%,100% { transform: translate(0,0); }
+  50% { transform: translate(15px,-15px); }
+}
+.animate-floatXY {
+  animation: floatXY 7s ease-in-out infinite;
+}
+
+/* Slow Rotation */
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.animate-spinSlow {
+  animation: spinSlow 14s linear infinite;
+}
+
+/* Smooth Parallax */
+.parallax {
+   transition: transform 0.12s ease-out;
+  will-change: transform;
+  pointer-events: none;
+}
+
+body{
+ font-family: 'Inter',sans-serif;
+}
